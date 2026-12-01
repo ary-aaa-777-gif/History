@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c1421">
+  <meta name="description" content="ارائه درس هشتم تاریخ یازدهم؛ رضاخان و تثبیت قدرت">
+  <title>رضاخان؛ تثبیت قدرت | تاریخ یازدهم</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <a class="brand" href="#home" id="homeBrand" aria-label="بازگشت به صفحه اصلی">
+        <span class="brand-mark" aria-hidden="true">ت</span>
+        <span class="brand-copy">
+          <strong>تاریخ یازدهم</strong>
+          <small>درس هشتم · دوره پهلوی اول</small>
+        </span>
+      </a>
+
+      <span class="header-tag">ارائه کلاسی</span>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <span class="eyebrow">درس هشتم تاریخ یازدهم</span>
+
+          <h1>رضاخان؛ <span>تثبیت قدرت</span></h1>
+
+          <p>
+            از کودتای ۱۲۹۹ تا پایان قاجاریه و آغاز سلطنت پهلوی؛
+            نگاهی مرحله‌به‌مرحله به رویدادها، شخصیت‌ها و زمینه‌های قدرت‌گیری رضاخان.
+          </p>
+        </div>
+
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="decor-circle circle-one"></span>
+          <span class="decor-circle circle-two"></span>
+          <span class="decor-line"></span>
+          <span class="hero-number">۰۸</span>
+        </div>
+      </section>
+
+      <section class="home-section" aria-labelledby="sectionsHeading">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">فهرست ارائه</span>
+            <h2 id="sectionsHeading">از کجا شروع کنیم؟</h2>
+          </div>
+
+          <p>برای ورود به هر بخش، کارت موردنظر را انتخاب کن.</p>
+        </div>
+
+        <div class="section-grid" id="homeSections">
+
+          <button class="section-card" type="button" data-section="people">
+            <span class="section-icon" aria-hidden="true">♙</span>
+            <span class="section-card-copy">
+              <strong>شخصیت‌ها</strong>
+              <small>افراد تأثیرگذار در رویدادها</small>
+            </span>
+            <span class="card-arrow" aria-hidden="true">←</span>
+          </button>
+
+          <button class="section-card" type="button" data-section="terms">
+            <span class="section-icon" aria-hidden="true">✳</span>
+            <span class="section-card-copy">
+              <strong>واژه‌ها و اصطلاحات</strong>
+              <small>مفاهیم مهم درس</small>
+            </span>
+            <span class="card-arrow" aria-hidden="true">←</span>
+          </button>
+
+          <button class="section-card featured-card" type="button" data-section="lesson">
+            <span class="section-icon" aria-hidden="true">▤</span>
+            <span class="section-card-copy">
+              <strong>توضیحات درس</strong>
+              <small>شرح کامل و فصل‌بندی‌شده</small>
+            </span>
+            <span class="card-arrow" aria-hidden="true">←</span>
+          </button>
+
+          <button class="section-card" type="button" data-section="timeline">
+            <span class="section-icon" aria-hidden="true">⌁</span>
+            <span class="section-card-copy">
+              <strong>خط زمانی</strong>
+              <small>رویدادها به ترتیب تاریخ</small>
+            </span>
+            <span class="card-arrow" aria-hidden="true">←</span>
+          </button>
+
+          <button class="section-card" type="button" data-section="resources">
+            <span class="section-icon" aria-hidden="true">↗</span>
+            <span class="section-card-copy">
+              <strong>منابع</strong>
+              <small>کتاب‌ها، مقاله‌ها و پیوندها</small>
+            </span>
+            <span class="card-arrow" aria-hidden="true">←</span>
+          </button>
+
+          <button class="section-card" type="button" data-section="summary">
+            <span class="section-icon" aria-hidden="true">✓</span>
+            <span class="section-card-copy">
+              <strong>پرسش</strong>
+              <small>پرسش‌های نمونه و پژوهشی</small>
+            </span>
+            <span class="card-arrow" aria-hidden="true">←</span>
+          </button>
+
+        </div>
+      </section>
+
+      <section class="detail-view" id="detailView" hidden aria-live="polite">
+
+        <div class="detail-topbar">
+          <button class="back-button" id="backButton" type="button">
+            <span aria-hidden="true">→</span>
+            بازگشت به فهرست
+          </button>
+
+          <span class="detail-course">تاریخ یازدهم · درس هشتم</span>
+        </div>
+
+        <div class="detail-heading">
+          <span class="detail-icon" id="detailIcon" aria-hidden="true">▤</span>
+
+          <div>
+            <span class="eyebrow" id="detailEyebrow">بخش ارائه</span>
+            <h2 id="detailTitle">عنوان بخش</h2>
+            <p id="detailIntro"></p>
+          </div>
+        </div>
+
+        <div class="detail-content" id="detailContent"></div>
+
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>تاریخ یازدهم · درس هشتم</span>
+      <span>رضاخان؛ تثبیت قدرت</span>
+    </footer>
+
+  </div>
+</body>
+</html>
